@@ -4,6 +4,6 @@
 
 ## Links
 
-- Repository: https://github.com/nirholas/Binance-US-MCP
-- Author: https://github.com/nirholas
-- Full documentation: https://raw.githubusercontent.com/nirholas/Binance-US-MCP/main/llms-full.txt
+- Repository: https://github.com/Sperax/Binance-US-MCP
+- Author: https://github.com/Sperax
+- Full documentation: https://raw.githubusercontent.com/Sperax/Binance-US-MCP/main/llms-full.txt

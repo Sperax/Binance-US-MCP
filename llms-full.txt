@@ -8,10 +8,10 @@ Binance-US-MCP is an open-source project by nirholas. A Model Context Protocol (
 
 ## Repository
 
-- URL: https://github.com/nirholas/Binance-US-MCP
+- URL: https://github.com/Sperax/Binance-US-MCP
 - Language: TypeScript
 - License: MIT
-- Author: nirholas
+- Author: Sperax
 
 ## Contributing
 

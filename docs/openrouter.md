@@ -57,6 +57,6 @@ Ask your AI about Binance.US markets, prices, and trading.
 
 ## Resources
 
-- [GitHub](https://github.com/nirholas/binance-us-mcp)
+- [GitHub](https://github.com/Sperax/binance-us-mcp)
 - [Binance.US API](https://docs.binance.us/)
 - [OpenRouter Docs](https://openrouter.ai/docs)

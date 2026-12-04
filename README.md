@@ -527,4 +527,4 @@ curl -X POST https://modelcontextprotocol.name/mcp/binance-us-mcp \
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/Binance-US-MCP&type=Date)](https://star-history.com/#nirholas/Binance-US-MCP&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Sperax/Binance-US-MCP&type=Date)](https://star-history.com/#Sperax/Binance-US-MCP&Date)
